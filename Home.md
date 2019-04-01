@@ -1,13 +1,10 @@
-Welcome to the SpringBootWebMongo1 wiki!
+# Arquitectura
 
+## Contexto
+## Excepciones
 
-#Arquitectura
+# Snippets
 
-##Contexto
-##Excepciones
-
-#Snippets
-
-##Contexto
-##Modulo de firmas
-##Comprobantes de operaciones
+## Contexto
+## Modulo de firmas
+## Comprobantes de operaciones
