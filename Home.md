@@ -1,7 +1,3 @@
-# Arquitectura
-
-## Contexto
-## Excepciones
 
 # Snippets
 
